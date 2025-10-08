@@ -1,0 +1,14 @@
+/* Copyright (C) 2020-2023 Aditya Shakya <adi1090x@gmail.com> */
+
+/* Colors */
+
+* {
+  background:    #282d2e;
+  background-alt: #3e352d;
+  //border:        #89ddff;
+  border:        #c3b69c;
+  foreground:    #c3b69c;
+  selected:      #d35126;
+  active:        #7aa2f7;
+  urgent:        #f7768e;
+}
